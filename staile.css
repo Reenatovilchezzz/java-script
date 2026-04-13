@@ -1,0 +1,61 @@
+body {
+    font-family: Arial;
+    background-color: #f0f0f0; /* Fondo gris claro */
+}
+
+/* ESTO CENTRA TODO EL TRABAJO */
+.contenedor {
+    width: 500px;
+    margin: 30px auto; /* auto a los lados = centrado */
+    padding: 20px;
+    background-color: white;
+    border: 2px solid red; /* Borde rojo */
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+    color: red; /* Título en rojo */
+}
+
+h3 {
+    color: red; /* Subtítulo también rojo */
+}
+
+input, textarea {
+    width: 100%;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 8px 15px;
+    background-color: red; /* Botón rojo */
+    color: white;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    background-color: darkred; /* Rojo más oscuro al pasar el mouse */
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 0 auto; /* Tabla centrada */
+}
+
+td {
+    padding: 8px;
+    border: 1px solid red; /* Bordes de tabla rojos */
+    text-align: center;
+}
+
+/* La primera fila de la tabla con fondo rojo */
+tr:first-child td {
+    background-color: red;
+    color: white;
+    font-weight: bold;
+}

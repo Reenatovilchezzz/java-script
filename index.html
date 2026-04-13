@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Tarea de JavaScript</title>
+    <link rel="stylesheet" href="staile.css">
+</head>
+<body>
+    <!-- Todo el contenido va dentro de este contenedor para centrarlo -->
+    <div class="contenedor">
+        <h2>Formulario de Contacto</h2>
+        
+        <!-- Formulario básico -->
+        <form>
+            Nombre: <br>
+            <input type="text" id="nombre"><br><br>
+            
+            Correo: <br>
+            <input type="text" id="correo"><br><br>
+            
+            Descripción: <br>
+            <textarea id="descripcion"></textarea><br><br>
+            
+            <button type="button" id="miBoton">Enviar</button>
+        </form>
+
+        <br>
+
+        <!-- La tabla que aparece después -->
+        <div id="miTabla" style="display: none;">
+            <h3>Datos Ingresados:</h3>
+            <table border="1">
+                <tr>
+                    <td>Nombre</td>
+                    <td>Correo</td>
+                    <td>Descripción</td>
+                    <td>Edad</td>
+                    <td>Género</td>
+                </tr>
+                <tr id="filaDatos">
+                    <!-- Aquí van los datos -->
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
